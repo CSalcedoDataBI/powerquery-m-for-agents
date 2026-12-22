@@ -136,6 +136,8 @@ python scripts/check_workflow_cost.py
 python -m unittest discover -s scripts -t scripts
 ```
 
+**Did this help you?** Tell me what worked and what did not: [open an issue](https://github.com/CSalcedoDataBI/powerquery-m-for-agents/issues/new/choose). Spanish is welcome too.
+
 ## License
 
 MIT © CSalcedoDataBI. The one-line function and constant descriptions are Microsoft's,
